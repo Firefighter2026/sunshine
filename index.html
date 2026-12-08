@@ -693,12 +693,12 @@ let pstate={};              // produkt -> {lvl, anzahl}
 // Baut die HTML einer Produktions-Kachel
 // Max. Durchläufe (Slots) je Gebäudelevel – produktübergreifend gleich
 function maxDurchlaeufe(lvl){
-  if(lvl<=2) return 3;   // Lvl 1-2
-  if(lvl<=5) return 4;   // Lvl 3-5
-  if(lvl<=8) return 5;   // Lvl 6-8
-  if(lvl<=11) return 6;  // Lvl 9-11
-  if(lvl<=14) return 7;  // Lvl 12-14
-  return 8;              // Lvl 15+
+  if(lvl<=2) return 4;   // Lvl 1-2
+  if(lvl<=5) return 5;   // Lvl 3-5
+  if(lvl<=8) return 6;   // Lvl 6-8
+  if(lvl<=11) return 7;  // Lvl 9-11
+  if(lvl<=14) return 8;  // Lvl 12-14
+  return 9;              // Lvl 15+
 }
 // Nur diese Gebäude gibt es EINFACH; alle anderen können mehrfach vorkommen
 // -> Produkt bekommt dann eine Gebäude-Liste (Level je Gebäude einstellbar)
